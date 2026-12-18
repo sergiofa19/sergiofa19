@@ -20,4 +20,6 @@ Técnico superior en **Administración de Sistemas Informáticos en Red (ASIR)**
 
 JavaScript · Node.js · HTML y CSS · Git y GitHub · GitHub Actions · PHP y MySQL (formación) · Administración de sistemas y redes (ciclo ASIR)
 
-<!-- Contacto: añade aquí tu enlace de LinkedIn, p. ej. - [LinkedIn](https://www.linkedin.com/in/TU-USUARIO) -->
+## Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/sergio-fern%C3%A1ndez-%C3%A1vila-178b2b301)
